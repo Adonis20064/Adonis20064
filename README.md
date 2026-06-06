@@ -49,12 +49,16 @@ class JorgeAdonis:
 
 ### 📊 Lenguajes más usados
 
-![Python](https://img.shields.io/badge/Python-35%25-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-25%25-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML](https://img.shields.io/badge/HTML-15%25-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-10%25-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Java](https://img.shields.io/badge/Java-10%25-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![React](https://img.shields.io/badge/React-5%25-61DAFB?style=flat-square&logo=react&logoColor=black)
+### 📊 Lenguajes más usados
+
+| Lenguaje | Progreso |
+|---|---|
+| 🐍 Python | ████████████░░░░ 35% |
+| ⚡ JavaScript | █████████░░░░░░░ 25% |
+| 🌐 HTML | ██████░░░░░░░░░░ 15% |
+| 🎨 CSS | ████░░░░░░░░░░░░ 10% |
+| ☕ Java | ████░░░░░░░░░░░░ 10% |
+| ⚛️ React | ██░░░░░░░░░░░░░░  5% |
 
 ---
 
