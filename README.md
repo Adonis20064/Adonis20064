@@ -1,14 +1,14 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:003300,100:00FF41&height=220&section=header&text=Jorge%20Adonis&fontSize=65&fontColor=00FF41&animation=fadeIn&fontAlignY=38&desc=Analista%20Programador%20%7C%20Ing.%20Ciberseguridad&descSize=18&descAlignY=58&descColor=ffffff)
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0a1628,100:58A6FF&height=220&section=header&text=Jorge%20Adonis&fontSize=65&fontColor=58A6FF&animation=fadeIn&fontAlignY=38&desc=Analista%20Programador%20%7C%20Ing.%20Ciberseguridad&descSize=18&descAlignY=58&descColor=ffffff)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00FF41&center=true&width=620&lines=Analista+Programador+%F0%9F%92%BB;Ing.+Ciberseguridad+%F0%9F%94%90;Full+Stack+%2B+Seguridad+Informatica+en+progreso+%F0%9F%9A%80;%22El+codigo+es+mi+arma%2C+la+seguridad+mi+escudo%22+%F0%9F%9B%A1%EF%B8%8F" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=58A6FF&center=true&width=620&lines=Analista+Programador+%F0%9F%92%BB;Ing.+Ciberseguridad+%F0%9F%94%90;Full+Stack+%2B+Seguridad+Informatica+en+progreso+%F0%9F%9A%80;%22El+codigo+es+mi+arma%2C+la+seguridad+mi+escudo%22+%F0%9F%9B%A1%EF%B8%8F" />
 
 <br/>
 
 [![Instagram](https://img.shields.io/badge/Instagram-death__xj-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/death_xj?igsh=MXdoOG9oY3gzajZqMw%3D%3D&utm_source=qr)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jorge%20Adonis-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jorge-adonis-81b223378)
-[![Visitas](https://komarev.com/ghpvc/?username=Adonis20064&style=for-the-badge&color=00FF41&label=VISITAS)](https://github.com/Adonis20064)
+[![Visitas](https://komarev.com/ghpvc/?username=Adonis20064&style=for-the-badge&color=58A6FF&label=VISITAS)](https://github.com/Adonis20064)
 
 </div>
 
@@ -61,12 +61,12 @@ class JorgeAdonis:
 ### 📈 GitHub Stats
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Adonis20064&show_icons=true&theme=chartreuse-dark&hide_border=true&count_private=true&title_color=00FF41&icon_color=00FF41" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adonis20064&layout=compact&theme=chartreuse-dark&hide_border=true&title_color=00FF41" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Adonis20064&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&title_color=58A6FF&icon_color=58A6FF" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adonis20064&layout=compact&theme=tokyonight&hide_border=true&title_color=58A6FF" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Adonis20064&theme=dark&hide_border=true&ring=00FF41&fire=00FF41&currStreakLabel=00FF41" />
+  <img src="https://streak-stats.demolab.com?user=Adonis20064&theme=tokyonight&hide_border=true&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" />
 </p>
 
 ---
@@ -82,9 +82,9 @@ class JorgeAdonis:
 <div align="center">
 
 > *"El código es mi arma, la seguridad mi escudo"* 🛡️
-> 
+>
 > **Full Stack + Seguridad Informática — en progreso 🚀**
 
 </div>
 
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:00FF41,50:003300,100:0D1117&height=120&section=footer)
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,50:0a1628,100:0D1117&height=120&section=footer)
